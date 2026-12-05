@@ -2,6 +2,14 @@
 
 All changes to the Bytepay governance deliverables are recorded here. Dates are ISO 8601.
 
+## 2026-12-05
+
+### Added
+- Deliverable 02: AI governance policy (PDF, 6 pages). Uploaded to the repository on 2026-12-01 and moved from the repository root into `deliverables/02-ai-governance-policy/` on 2026-12-05. Filename is now `Bytepay_AI_Governance_Policy.pdf`.
+
+### Complete
+- All five deliverables in the assessed set are now published: risk register (PDF and XLSX), AI governance policy, departmental roles and responsibilities, project summary, and main project report.
+
 ## 2026-11-26
 
 ### Added
