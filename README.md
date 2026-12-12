@@ -33,12 +33,28 @@ Using a voluntary international framework alongside binding domestic law is deli
 
 The register is provided in two forms: a PDF for reading and an editable XLSX so the working document, including its scoring model and controls, can be inspected.
 
+## Downloads
+
+Stable download links, served from the [latest release](https://github.com/don-makav3li666/bytepay-ai-governance/releases/latest). These URLs never change, and each asset records its own download count, so the release page shows which documents readers actually open.
+
+| Deliverable | Format | Download |
+|---|---|---|
+| Risk assessment register with treatment strategies | PDF | [Download](https://github.com/don-makav3li666/bytepay-ai-governance/releases/latest/download/Bytepay_AI_Risk_Assessment_Register.pdf) |
+| Risk assessment register workbook (editable) | XLSX | [Download](https://github.com/don-makav3li666/bytepay-ai-governance/releases/latest/download/Bytepay_AI_Risk_Assessment_Register.xlsx) |
+| AI governance policy | PDF | [Download](https://github.com/don-makav3li666/bytepay-ai-governance/releases/latest/download/Bytepay_AI_Governance_Policy.pdf) |
+| Departmental roles and responsibilities | PDF | [Download](https://github.com/don-makav3li666/bytepay-ai-governance/releases/latest/download/Bytepay_Departmental_Roles_and_Responsibilities.pdf) |
+| Project summary (executive summary) | PDF | [Download](https://github.com/don-makav3li666/bytepay-ai-governance/releases/latest/download/Bytepay_Project_Summary.pdf) |
+| Main project report | PDF | [Download](https://github.com/don-makav3li666/bytepay-ai-governance/releases/latest/download/Bytepay_Main_Project_Report.pdf) |
+
+Release assets are refreshed automatically whenever a file in `deliverables/` changes (see `.github/workflows/sync-release-assets.yml`), so an edited document reaches these links with no manual step. The files in `deliverables/` remain the source of truth and the place to browse history and diffs.
+
 ## Repository structure
 
 ```
 /
 ├── README.md                  This file
 ├── CHANGELOG.md               Record of changes to each deliverable
+├── .github/workflows/         Keeps the release download assets in sync
 ├── deliverables/
 │   ├── 01-risk-assessment-register/     Register PDF + editable XLSX
 │   ├── 02-ai-governance-policy/
