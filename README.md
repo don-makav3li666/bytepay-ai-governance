@@ -46,7 +46,7 @@ Stable download links, served from the [latest release](https://github.com/don-m
 | Project summary (executive summary) | PDF | [Download](https://github.com/don-makav3li666/bytepay-ai-governance/releases/latest/download/Bytepay_Project_Summary.pdf) |
 | Main project report | PDF | [Download](https://github.com/don-makav3li666/bytepay-ai-governance/releases/latest/download/Bytepay_Main_Project_Report.pdf) |
 
-Release assets are refreshed automatically whenever a file in `deliverables/` changes (see `.github/workflows/sync-release-assets.yml`), so an edited document reaches these links with no manual step. The files in `deliverables/` remain the source of truth and the place to browse history and diffs.
+Release assets are refreshed whenever a deliverable is updated, so these links keep serving the current version while the download counts accumulate. The files in `deliverables/` remain the source of truth and the place to browse history and diffs.
 
 ## Repository structure
 
@@ -54,7 +54,6 @@ Release assets are refreshed automatically whenever a file in `deliverables/` ch
 /
 ├── README.md                  This file
 ├── CHANGELOG.md               Record of changes to each deliverable
-├── .github/workflows/         Keeps the release download assets in sync
 ├── deliverables/
 │   ├── 01-risk-assessment-register/     Register PDF + editable XLSX
 │   ├── 02-ai-governance-policy/
