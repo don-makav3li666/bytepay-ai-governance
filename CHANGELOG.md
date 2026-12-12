@@ -2,6 +2,15 @@
 
 All changes to the Bytepay governance deliverables are recorded here. Dates are ISO 8601.
 
+## 2026-12-12
+
+### Added
+- Release `deliverables-v1.0`: all six deliverable files (five PDFs plus the editable register workbook) published as release assets with stable download URLs. Each asset reports its own download count, which shows which documents are actually opened rather than just viewed.
+- GitHub Actions workflow `.github/workflows/sync-release-assets.yml`: refreshes the release assets whenever anything under `deliverables/` changes, so the stable links always serve the current version.
+
+### Changed
+- README gained a Downloads section listing the stable links, alongside the existing links to the files in the repository (kept for browsing, history and diffs).
+
 ## 2026-12-05
 
 ### Added
